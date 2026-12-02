@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#00ADD8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00ADD8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="16" fill="url(#glow)"/>
+
+  <!-- subtle distributed-systems node graph (right) -->
+  <g stroke="#2dd4bf" stroke-opacity="0.18" stroke-width="1.5" fill="none">
+    <path d="M980,70 L1120,120 M1120,120 L1060,210 M1060,210 L960,250 M960,250 L900,160 M900,160 L980,70 M900,160 L1120,120 M1180,230 L1060,210 M1180,70 L1120,120 M1010,300 L960,250"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="980" cy="70" r="5" fill-opacity="0.9"/>
+    <circle cx="1120" cy="120" r="7" fill-opacity="0.95"/>
+    <circle cx="1060" cy="210" r="5" fill-opacity="0.85"/>
+    <circle cx="960" cy="250" r="6" fill-opacity="0.9"/>
+    <circle cx="900" cy="160" r="5" fill-opacity="0.8"/>
+    <circle cx="1180" cy="230" r="4" fill-opacity="0.6"/>
+    <circle cx="1180" cy="70" r="4" fill-opacity="0.6"/>
+    <circle cx="1010" cy="300" r="4" fill-opacity="0.55"/>
+  </g>
+
+  <!-- text block -->
+  <text x="72" y="104" fill="#22d3ee" font-size="17" font-weight="700" letter-spacing="5">SOFTWARE ARCHITECT</text>
+  <text x="70" y="178" fill="#ffffff" font-size="66" font-weight="800" letter-spacing="-1.5">Arion Caio</text>
+  <rect x="74" y="198" width="92" height="4" rx="2" fill="url(#accent)"/>
+  <text x="74" y="236" fill="#c9d4e3" font-size="25" font-weight="600">Staff Software Engineer</text>
+  <text x="74" y="280" fill="#7d8aa0" font-size="19">Architecting mission-critical systems — from distributed cloud to the Linux kernel.</text>
+</svg>
